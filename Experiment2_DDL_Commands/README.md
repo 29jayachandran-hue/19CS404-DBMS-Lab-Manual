@@ -104,124 +104,132 @@ CREATE TABLE Table_Name (
 ```
 
 **Question 1**
---
--- Paste Question 1 here
-
 ```sql
--- Paste your SQL code below for Question 1
+Create a table named Reviews with the following columns:
+  ReviewID as INTEGER
+  ProductID as INTEGER
+  Rating as REAL
+  ReviewText as TEXT
 ```
 
 **Output:**
 
-![Output1](output.png)
+<img width="1237" height="771" alt="Screenshot 2026-11-27 084257" src="https://github.com/user-attachments/assets/28339923-b984-4bdd-8e93-29dc4c0635f5" />
+
 
 **Question 2**
----
--- Paste Question 2 here
-
-```sql
--- Paste your SQL code below for Question 2
+```
+Create a new table named item with the following specifications and constraints:
+  item_id as TEXT and as primary key.
+  item_desc as TEXT.
+  rate as INTEGER.
+  icom_id as TEXT with a length of 4.
+  icom_id is a foreign key referencing com_id in the company table.
+  The foreign key should cascade updates and deletes.
+  item_desc and rate should not accept NULL.
 ```
 
 **Output:**
+<img width="1246" height="722" alt="Screenshot 2026-11-27 084535" src="https://github.com/user-attachments/assets/ac73fc15-4d01-4b3a-b686-62756cdb58a0" />
 
-![Output2](output.png)
 
 **Question 3**
----
--- Paste Question 3 here
-
-```sql
--- Paste your SQL code below for Question 3
+```
+Create a table named Department with the following constraints:
+  DepartmentID as INTEGER should be the primary key.
+  DepartmentName as TEXT should be unique and not NULL.
+  Location as TEXT.
 ```
 
 **Output:**
 
-![Output3](output.png)
+<img width="1242" height="676" alt="Screenshot 2026-11-27 084930" src="https://github.com/user-attachments/assets/b25d5df2-6bab-43e6-9f58-e308290258a1" />
+
 
 **Question 4**
----
--- Paste Question 4 here
-
-```sql
--- Paste your SQL code below for Question 4
 ```
-
+Insert a new product with ProductID 101, Name Laptop, Category Electronics, Price 1500, and Stock 50 into the Products table.
+```
 **Output:**
 
-![Output4](output.png)
+
+<img width="1246" height="640" alt="Screenshot 2026-11-27 085603" src="https://github.com/user-attachments/assets/b15f7e15-d69b-4742-9a82-ff61f8e86d38" />
+
 
 **Question 5**
----
--- Paste Question 5 here
-
-```sql
--- Paste your SQL code below for Question 5
+```
+Create a new table named contacts with the following specifications:
+  contact_id as INTEGER and primary key.
+  first_name as TEXT and not NULL.
+  last_name as TEXT and not NULL.
+  email as TEXT.
+  phone as TEXT and not NULL with a check constraint to ensure the length of phone is at least 10 characters.
 ```
 
 **Output:**
+<img width="1247" height="762" alt="Screenshot 2026-11-27 085823" src="https://github.com/user-attachments/assets/06fd20fe-0250-464a-800d-b38afedfd715" />
 
-![Output5](output.png)
 
 **Question 6**
----
--- Paste Question 6 here
-
-```sql
--- Paste your SQL code below for Question 6
 ```
+Insert the following products into the Products table:
 
+Name        Category     Price       Stock
+----------  -----------  ----------  ----------
+Smartphone  Electronics  800         150
+Headphones  Accessories  200         300
+For example:
+```
 **Output:**
+<img width="1220" height="713" alt="Screenshot 2026-11-27 090034" src="https://github.com/user-attachments/assets/31ea26ae-7454-40df-9f84-c4a94a18ad65" />
 
-![Output6](output.png)
 
 **Question 7**
----
--- Paste Question 7 here
-
-```sql
--- Paste your SQL code below for Question 7
 ```
-
+Write an SQL Query to add the attributes designation, net_salary, and dob to the Companies table with the following data types:
+  designation as VARCHAR(50)
+  net_salary as NUMBER
+  dob as DATE
+```
 **Output:**
 
-![Output7](output.png)
+
+<img width="1247" height="772" alt="Screenshot 2026-11-27 090220" src="https://github.com/user-attachments/assets/1d6e6b33-7c30-42e8-9e6f-402f268eb4c1" />
+
 
 **Question 8**
----
--- Paste Question 8 here
-
-```sql
--- Paste your SQL code below for Question 8
+```
+Insert all books from Out_of_print_books into Books
+Table attributes are ISBN, Title, Author, Publisher, YearPublished
 ```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1238" height="692" alt="Screenshot 2026-11-27 090310" src="https://github.com/user-attachments/assets/32cb7b98-4ad5-498d-8bbd-199166620999" />
+
 
 **Question 9**
----
--- Paste Question 9 here
-
-```sql
--- Paste your SQL code below for Question 9
+```
+Write an SQL query to add a new column email of type TEXT to the Student_details table, and ensure that this column cannot contain NULL values and make default value as 'Invalid'
 ```
 
 **Output:**
 
-![Output9](output.png)
+<img width="1227" height="641" alt="Screenshot 2026-11-27 090401" src="https://github.com/user-attachments/assets/46e6a7c6-f631-4c74-9d8d-32e394ff2330" />
+
 
 **Question 10**
----
--- Paste Question 10 here
-
-```sql
--- Paste your SQL code below for Question 10
 ```
-
+Create a table named ProjectAssignments with the following constraints:
+  AssignmentID as INTEGER should be the primary key.
+  EmployeeID as INTEGER should be a foreign key referencing Employees(EmployeeID).
+  ProjectID as INTEGER should be a foreign key referencing Projects(ProjectID).
+  AssignmentDate as DATE should be NOT NULL.
+```
 **Output:**
 
-![Output10](output.png)
+<img width="1250" height="686" alt="Screenshot 2026-11-27 090544" src="https://github.com/user-attachments/assets/8efceebb-58ec-4b7a-9c7a-088390c55dbf" />
+
 
 
 ## RESULT
