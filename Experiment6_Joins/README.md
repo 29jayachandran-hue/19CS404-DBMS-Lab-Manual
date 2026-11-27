@@ -305,7 +305,8 @@ Salesman Table: (salesman_id, name, city, commission)
 
 **Output:**
 
-![Uploading image.png…]()
+<img width="397" height="758" alt="image" src="https://github.com/user-attachments/assets/464293c4-b160-4a05-8d08-5e9f2b14cd81" />
+
 
 
 ## RESULT
