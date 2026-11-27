@@ -43,6 +43,7 @@ Sample table: Patients Table
 ```
 
 **Output:**
+
 <img width="590" height="676" alt="image" src="https://github.com/user-attachments/assets/631e8897-bb7b-4893-aa04-81771d94d58f" />
 
 **Question 2**
@@ -52,6 +53,7 @@ Sample table:Appointments Table
 ```
 
 **Output:**
+
 <img width="500" height="801" alt="image" src="https://github.com/user-attachments/assets/9bc97568-41e7-4d66-a098-8666874bee01" />
 
 **Question 3**
@@ -60,6 +62,7 @@ What is the most common time slot for appointments for each doctor?
 Sample table:Appointments Table
 ```
 **Output:**
+
 <img width="762" height="807" alt="image" src="https://github.com/user-attachments/assets/26551cf9-f125-4bda-8dae-edf388c83947" />
 
 **Question 4**
@@ -76,6 +79,7 @@ inventory   INTEGER
 price       REAL
 ```
 **Output:**
+
 <img width="517" height="587" alt="image" src="https://github.com/user-attachments/assets/86b2939c-fed3-40fb-a2dc-04f6b3714aa3" />
 
 **Question 5**
@@ -91,6 +95,7 @@ email       TEXT
 phone       INTEGER
 ```
 **Output:**
+
 <img width="476" height="612" alt="image" src="https://github.com/user-attachments/assets/36f78511-7648-4f72-90a2-0743f55bac93" />
 
 **Question 6**
@@ -100,6 +105,7 @@ Sample table: customer
 ```
 
 **Output:**
+
 <img width="336" height="630" alt="image" src="https://github.com/user-attachments/assets/9c65b4f4-f524-4cbd-aeda-16cbec313c61" />
 
 
@@ -117,6 +123,7 @@ income      INTEGER
 ```
 
 **Output:**
+
 <img width="310" height="641" alt="image" src="https://github.com/user-attachments/assets/3cc649a9-87dd-4508-9ae7-21c4df2e8e82" />
 
 
@@ -126,6 +133,7 @@ Write the SQL query that achieves the grouping of data by age, calculates the mi
 Sample table: employee
 ```
 **Output:**
+
 <img width="387" height="688" alt="image" src="https://github.com/user-attachments/assets/94c49f55-67e2-4c15-8904-be90604a18e0" />
 
 
@@ -136,6 +144,7 @@ Sample table: customer1
 ```
 
 **Output:**
+
 <img width="472" height="832" alt="image" src="https://github.com/user-attachments/assets/65ebda9b-c589-412c-9b61-21bde2e40a3d" />
 
 **Question 10**
@@ -144,6 +153,7 @@ Write the SQL query that achieves the grouping of data by occupation, calculates
 Sample table: employee1
 ```
 **Output:**
+
 <img width="432" height="752" alt="image" src="https://github.com/user-attachments/assets/29299e12-4023-45bb-96e6-ab52a56b3435" />
 
 
