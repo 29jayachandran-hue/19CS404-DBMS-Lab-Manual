@@ -37,124 +37,114 @@ HAVING condition;
 ```
 
 **Question 1**
---
--- Paste Question 1 here
-
-```sql
--- Paste your SQL code below for Question 1
+```
+How many patients are there in each age group category (e.g., under 20, 20-30, 30-40, etc.)?
+Sample table: Patients Table
 ```
 
 **Output:**
-
-![Output1](output.png)
+<img width="590" height="676" alt="image" src="https://github.com/user-attachments/assets/631e8897-bb7b-4893-aa04-81771d94d58f" />
 
 **Question 2**
----
--- Paste Question 2 here
-
-```sql
--- Paste your SQL code below for Question 2
+```
+What is the total number of appointments scheduled by each doctor?
+Sample table:Appointments Table
 ```
 
 **Output:**
-
-![Output2](output.png)
+<img width="500" height="801" alt="image" src="https://github.com/user-attachments/assets/9bc97568-41e7-4d66-a098-8666874bee01" />
 
 **Question 3**
----
--- Paste Question 3 here
-
-```sql
--- Paste your SQL code below for Question 3
 ```
-
+What is the most common time slot for appointments for each doctor?
+Sample table:Appointments Table
+```
 **Output:**
-
-![Output3](output.png)
+<img width="762" height="807" alt="image" src="https://github.com/user-attachments/assets/26551cf9-f125-4bda-8dae-edf388c83947" />
 
 **Question 4**
----
--- Paste Question 4 here
-
-```sql
--- Paste your SQL code below for Question 4
 ```
-
+Write a SQL query to calculate total available amount of fruits that has a price greater than 0.5 . Return total Count. 
+Note: Inventory attribute contains amount of fruits
+Table: fruits
+name        type
+----------  ----------
+id          INTEGER
+name        TEXT
+unit        TEXT
+inventory   INTEGER
+price       REAL
+```
 **Output:**
-
-![Output4](output.png)
+<img width="517" height="587" alt="image" src="https://github.com/user-attachments/assets/86b2939c-fed3-40fb-a2dc-04f6b3714aa3" />
 
 **Question 5**
----
--- Paste Question 5 here
-
-```sql
--- Paste your SQL code below for Question 5
 ```
-
+Write a SQL query to Calculate the average email length (in characters) for people who lives in Mumbai city
+Table: customer
+name        type
+----------  ----------
+id          INTEGER
+name        TEXT   
+city        TEXT
+email       TEXT
+phone       INTEGER
+```
 **Output:**
-
-![Output5](output.png)
+<img width="476" height="612" alt="image" src="https://github.com/user-attachments/assets/36f78511-7648-4f72-90a2-0743f55bac93" />
 
 **Question 6**
----
--- Paste Question 6 here
-
-```sql
--- Paste your SQL code below for Question 6
+```
+Write a SQL query to return the total number of rows in the 'customer' table where the city is not Noida.
+Sample table: customer
 ```
 
 **Output:**
+<img width="336" height="630" alt="image" src="https://github.com/user-attachments/assets/9c65b4f4-f524-4cbd-aeda-16cbec313c61" />
 
-![Output6](output.png)
 
 **Question 7**
----
--- Paste Question 7 here
-
-```sql
--- Paste your SQL code below for Question 7
+```
+Write a SQL query to find the total income of employees aged 40 or above.
+Table: employee
+name        type
+----------  ----------
+id          INTEGER
+name        TEXT
+age         INTEGER
+city        TEXT
+income      INTEGER
 ```
 
 **Output:**
+<img width="310" height="641" alt="image" src="https://github.com/user-attachments/assets/3cc649a9-87dd-4508-9ae7-21c4df2e8e82" />
 
-![Output7](output.png)
 
 **Question 8**
----
--- Paste Question 8 here
-
-```sql
--- Paste your SQL code below for Question 8
 ```
-
+Write the SQL query that achieves the grouping of data by age, calculates the minimum income for each age group, and includes only those age groups where the minimum income is less than 400,000.
+Sample table: employee
+```
 **Output:**
+<img width="387" height="688" alt="image" src="https://github.com/user-attachments/assets/94c49f55-67e2-4c15-8904-be90604a18e0" />
 
-![Output8](output.png)
 
 **Question 9**
----
--- Paste Question 9 here
-
-```sql
--- Paste your SQL code below for Question 9
+```
+Which cities (addresses) in the "customer1" table have an average salary lesser than Rs. 15000
+Sample table: customer1
 ```
 
 **Output:**
-
-![Output9](output.png)
+<img width="472" height="832" alt="image" src="https://github.com/user-attachments/assets/65ebda9b-c589-412c-9b61-21bde2e40a3d" />
 
 **Question 10**
----
--- Paste Question 10 here
-
-```sql
--- Paste your SQL code below for Question 10
 ```
-
+Write the SQL query that achieves the grouping of data by occupation, calculates the total work hours for each occupation, and excludes occupations where the total work hour sum is not greater than 20.
+Sample table: employee1
+```
 **Output:**
-
-![Output10](output.png)
+<img width="432" height="752" alt="image" src="https://github.com/user-attachments/assets/29299e12-4023-45bb-96e6-ab52a56b3435" />
 
 
 ## RESULT
